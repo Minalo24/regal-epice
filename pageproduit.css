@@ -1,0 +1,107 @@
+
+body{  
+
+    font-family: Arial, Helvetica, sans-serif;/* police*/
+    margin: 0;
+    padding: 0;/* supprime les espaces autour de la page*/
+    background-position: center; /* mettre l'image de fond au centre*/
+   background-image: url(../SITEWEB/Médias/imagedefond.jpeg);
+    background-repeat: no-repeat;/* empeche l'image de se repeter*/
+    background-size:cover;/* image couvre tout la page*/
+    
+}
+/*en tete*/
+.header{
+     background-color: white;
+    display: flex;/*active flexbox*/
+     justify-content: space-between;/*espace entre les elements*/
+    text-align: center; /* centre le texte*/
+    padding: 20px 40px;/*espace 20px en haut/en bas et 40px gauche/droite*/
+    position: fixed;
+    width: 96%;
+    height: 20%;
+}
+.nav a{
+    color:black;
+    margin-left: 20px ;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 100%;
+}
+.nav a:hover{
+    background-color:brown;
+    color: white;
+    cursor: pointer;
+    
+}
+.logo img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;}
+
+
+.titre h1{
+    justify-content: center;
+    color: rgb(77, 18, 18);
+    font-size: 400%;
+}
+.products a{
+text-decoration: none;
+}
+
+.products{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    padding: 40px;
+    margin-top: 250px;
+}
+.product{
+    background:white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+
+}
+.product img
+{
+width: 20%;
+height: 5%;
+object-fit: cover;
+border-radius: 8px;
+
+}
+.prince {
+    font-weight: bold;
+    color: #7d160d;
+}
+
+h1{
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 500%;
+}
+
+hr{
+    height: 4px;
+    background-color: black;
+}
+
+/* en bas*/
+
+.footer{
+     background-image:url(../SITEWEB/Médias/decoratimg.jpeg);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.emoji img {
+    width: 50px;
+    height: 50px;
+    border-radius: 500%;
+}
+
+
+
+

@@ -1,0 +1,90 @@
+body{  
+
+    font-family: Arial, Helvetica, sans-serif;/* police*/
+    margin: 0;
+    padding: 0;/* supprime les espaces autour de la page*/
+    background-position: center; /* mettre l'image de fond au centre*/
+   background-image: url(../SITEWEB/Médias/imagedefond.jpeg);
+    background-repeat: no-repeat;/* empeche l'image de se repeter*/
+    background-size:cover;/* image couvre tout la page*/
+    
+}
+/*en tete*/
+.header{
+     background-color: white;
+    display: flex;/*active flexbox*/
+     justify-content: space-between;/*espace entre les elements*/
+    text-align: center; /* centre le texte*/
+    padding: 20px 40px;/*espace 20px en haut/en bas et 40px gauche/droite*/
+    position: fixed;
+    width: 96%;
+    height: 20%;
+}
+.nav a{
+    color:black;
+    margin-left: 20px ;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 100%;
+}
+
+.nav a:hover{
+    background-color:brown;
+    color: white;
+    cursor: pointer;
+    
+}
+.logo img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;}
+
+h1{
+    justify-content: center;
+    color: rgb(77, 18, 18);
+    font-size: 400%;
+}
+/*au milieu*/
+hr{
+    background-color: black;
+    height: 4px;
+}
+.img img{
+    margin-top: 250px;
+justify-content: center;
+width: 40%;
+height: 5%;
+border-radius: 20%;
+}
+.img2 img{
+    justify-content: center;
+width: 40%;
+height: 5%;
+border-radius: 20%;
+}
+.main{
+    text-align: center;
+    justify-content: center;
+}
+
+.pack img{
+    width: 300px;
+    height: 200PX;
+}
+
+
+/* en bas*/
+
+.footer{
+    background-image:url(../SITEWEB/Médias/decoratimg.jpeg);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.emoji img {
+    width: 50px;
+    height: 50px;
+    border-radius: 200%;
+}
+
+
